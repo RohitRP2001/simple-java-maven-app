@@ -27,6 +27,11 @@ pipeline {
                 sh './jenkins/scripts/deliver.sh' 
             }
         }
+        stage('Completed Job') { 
+            steps {
+                echo "Job completed!"
+            }
+        }
        
     }
 }
